@@ -1,11 +1,16 @@
 {
-  "versionCode": 200700199,
-  "versionName": "2.7.1",
-  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-Manager-2.7.1.apk",
-  "sha256": "78ba3020b3b359aeae703d4081008cdef34716d82bec5f3aa928d5d2ba5c4ced",
-  "createdAt": "2026-12-05T18:00:00",
-  "notes": "## Orbit Manager 2.7.1\n\n- Fixes scrolling that froze or slowed on the Orbit screen, especially in Arabic.\n- The apps and privacy lists no longer re-scan every installed app on each visit.",
+  "versionCode": 200700299,
+  "versionName": "2.7.2",
+  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-Manager-2.7.2.apk",
+  "sha256": "ed5bcd4fead34e5f09b1717b5c39063b852514787b747cc900fa53809d2ebd6c",
+  "createdAt": "2026-12-05T18:20:00",
+  "notes": "## Orbit Manager 2.7.2\n\n- Quick account switching: a new card lists the Google accounts shared by your patched apps and opens Orbit to add or switch them.\n- Refreshed Orbit screen: a clear status header and smooth list animations.\n- Fixes a crash when scrolling the Orbit screen.",
   "history": [
+    {
+      "versionName": "2.7.2",
+      "createdAt": "2026-12-05T18:20:00",
+      "notes": "## Orbit Manager 2.7.2\n\n- Quick account switching: a new card lists the Google accounts shared by your patched apps and opens Orbit to add or switch them.\n- Refreshed Orbit screen: a clear status header and smooth list animations.\n- Fixes a crash when scrolling the Orbit screen."
+    },
     {
       "versionName": "2.7.1",
       "createdAt": "2026-12-05T18:00:00",
