@@ -1,11 +1,16 @@
 {
-  "versionCode": 200700099,
-  "versionName": "2.7.0",
-  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-Manager-2.7.0.apk",
-  "sha256": "decbc6d0294d3c9aae92c91a0eaf496c508ea4c1c55e46651d81b7e37489cb71",
-  "createdAt": "2026-12-05T00:00:00",
-  "notes": "## Orbit Manager 2.7.0\n\n- Reseam patch engine support (.reseam sources).\n- Install under another package name for Huawei and Honor phones.\n- In-app updater and Orbit-only changelog.\n- Known-app names in the apps list; TikTok and others searchable.\n- Fixes: a broken source no longer takes down the others.",
+  "versionCode": 200700199,
+  "versionName": "2.7.1",
+  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-Manager-2.7.1.apk",
+  "sha256": "78ba3020b3b359aeae703d4081008cdef34716d82bec5f3aa928d5d2ba5c4ced",
+  "createdAt": "2026-12-05T18:00:00",
+  "notes": "## Orbit Manager 2.7.1\n\n- Fixes scrolling that froze or slowed on the Orbit screen, especially in Arabic.\n- The apps and privacy lists no longer re-scan every installed app on each visit.",
   "history": [
+    {
+      "versionName": "2.7.1",
+      "createdAt": "2026-12-05T18:00:00",
+      "notes": "## Orbit Manager 2.7.1\n\n- Fixes scrolling that froze or slowed on the Orbit screen, especially in Arabic.\n- The apps and privacy lists no longer re-scan every installed app on each visit."
+    },
     {
       "versionName": "2.7.0",
       "createdAt": "2026-12-05T00:00:00",
