@@ -1,0 +1,15 @@
+{
+  "versionCode": 200600199,
+  "versionName": "2.6.1",
+  "url": "https://github.com/TweaksDev22/Orbit/releases/download/manager-1.0/Orbit-Manager-1.0.apk",
+  "sha256": "c5dde26489a05de0aba477f2fe732ef9f87df8ee9c4dfe5dbd6802371334b879",
+  "createdAt": "2026-01-01T00:00:00",
+  "notes": "## Orbit Manager 2.6.1\n\n- First Orbit Manager release.\n- Patch engines: Orbit (ReVanced), Morphe and Reseam.\n- Every patched app linked to Orbit.\n- In-app updater.",
+  "history": [
+    {
+      "versionName": "2.6.1",
+      "createdAt": "2026-01-01T00:00:00",
+      "notes": "## Orbit Manager 2.6.1\n\n- First Orbit Manager release.\n- Patch engines: Orbit (ReVanced), Morphe and Reseam.\n- Every patched app linked to Orbit.\n- Install under another package name for Huawei and Honor.\n- In-app updater."
+    }
+  ]
+}
