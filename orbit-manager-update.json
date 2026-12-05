@@ -1,15 +1,20 @@
 {
-  "versionCode": 200600199,
-  "versionName": "2.6.1",
-  "url": "https://github.com/TweaksDev22/Orbit/releases/download/manager-1.0/Orbit-Manager-1.0.apk",
-  "sha256": "c5dde26489a05de0aba477f2fe732ef9f87df8ee9c4dfe5dbd6802371334b879",
-  "createdAt": "2026-01-01T00:00:00",
-  "notes": "## Orbit Manager 2.6.1\n\n- First Orbit Manager release.\n- Patch engines: Orbit (ReVanced), Morphe and Reseam.\n- Every patched app linked to Orbit.\n- In-app updater.",
+  "versionCode": 200700099,
+  "versionName": "2.7.0",
+  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-Manager-2.7.0.apk",
+  "sha256": "decbc6d0294d3c9aae92c91a0eaf496c508ea4c1c55e46651d81b7e37489cb71",
+  "createdAt": "2026-12-05T00:00:00",
+  "notes": "## Orbit Manager 2.7.0\n\n- Reseam patch engine support (.reseam sources).\n- Install under another package name for Huawei and Honor phones.\n- In-app updater and Orbit-only changelog.\n- Known-app names in the apps list; TikTok and others searchable.\n- Fixes: a broken source no longer takes down the others.",
   "history": [
+    {
+      "versionName": "2.7.0",
+      "createdAt": "2026-12-05T00:00:00",
+      "notes": "## Orbit Manager 2.7.0\n\n- Reseam patch engine support (.reseam sources).\n- Install under another package name for Huawei and Honor phones.\n- In-app updater and Orbit-only changelog.\n- Known-app names in the apps list; TikTok and others searchable.\n- Fixes: a broken source no longer takes down the others."
+    },
     {
       "versionName": "2.6.1",
       "createdAt": "2026-01-01T00:00:00",
-      "notes": "## Orbit Manager 2.6.1\n\n- First Orbit Manager release.\n- Patch engines: Orbit (ReVanced), Morphe and Reseam.\n- Every patched app linked to Orbit.\n- Install under another package name for Huawei and Honor.\n- In-app updater."
+      "notes": "## Orbit Manager 2.6.1\n\n- First Orbit Manager release.\n- Patch engines: Orbit (ReVanced), Morphe and Reseam.\n- Every patched app linked to Orbit."
     }
   ]
 }
