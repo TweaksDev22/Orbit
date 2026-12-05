@@ -1,0 +1,22 @@
+{
+  "versionCode": 252432082,
+  "versionName": "0.3.18.252432-45",
+  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432082-arm64-v8a.apk",
+  "sha256": "3b8f793833a2e3efd31ce34ce2320f05d6798eb781c7aa31111822e3fb369ee4",
+  "variants": {
+    "arm64-v8a": {
+      "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432082-arm64-v8a.apk",
+      "sha256": "3b8f793833a2e3efd31ce34ce2320f05d6798eb781c7aa31111822e3fb369ee4"
+    },
+    "armeabi-v7a": {
+      "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432082-armeabi-v7a.apk",
+      "sha256": "1460e1e42006ed1f8d706700274eda83cc7b9156e06982f2ae722d4c1dd39c67"
+    },
+    "x86_64": {
+      "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432082-x86_64.apk",
+      "sha256": "1d755be9461af575cdc1afe760e10e039123342c763874668726865c4a37b128"
+    }
+  },
+  "createdAt": "2026-12-05T19:15:00",
+  "notes": "## Orbit\n\n- New glass look: a fresh app icon, a gradient background and translucent settings cards.\n- Light and dark themes refreshed."
+}
