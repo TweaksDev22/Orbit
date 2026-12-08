@@ -1,8 +1,20 @@
 {
-  "versionCode": 252432085,
-  "versionName": "0.3.18.252432-48",
-  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432085.apk",
-  "sha256": "d3c2b85508d1ce77064e091559cfd68beb1bfcac44f9043a4bfa2f3454a8ebc4",
-  "createdAt": "2026-12-05T23:32:00",
-  "notes": "## Orbit\n\n- Sync notifications: one tap in Cloud Messaging links every app so push notifications arrive (enables messaging, accepts new apps, unblocks any held back, forces reconnect).\n- Backup now keeps notifications working after a reinstall: it saves the push identity, so restoring the file keeps your apps' tokens valid.\n- Re-link app: a per-app button that makes an app register again when notifications stop."
+  "versionCode": 252432095,
+  "versionName": "0.3.18.252432-58",
+  "url": "https://raw.githubusercontent.com/TweaksDev22/Orbit/main/releases/Orbit-252432095.apk",
+  "sha256": "5f48d8206db37c1b6ca13de7464b01176372a143f880ac5099ee1d920b81ea61",
+  "createdAt": "2026-12-08T20:00:00",
+  "notes": "## Orbit\n\n- New glass home: a live status card with push state, linked-app and account counts, and quick Sync / Test / Health actions.\n- Action chips now glow in your chosen accent as coloured glass, and follow the theme.\n- Added a \"What's new\" changelog screen.\n- My apps now lists only apps actually bound to Orbit.\n- Fixed the account count on the home card.\n- Android 14 support: push, keep-alive and Find-My-Device services keep working on the newest Android.\n- Fixed \"installation failed -127\" on some Huawei devices and a Find-My-Device ring crash.\n- The Orbit Store companion is now detected correctly.",
+  "history": [
+    {
+      "versionName": "0.3.18.252432-58",
+      "createdAt": "2026-12-08T20:00:00",
+      "notes": "## Orbit 0.3.18.252432-58\n\n- New glass home dashboard with live push state and quick actions.\n- Themed coloured-glass action chips and a \"What's new\" changelog.\n- My apps lists only apps bound to Orbit; home account count fixed.\n- Android 14 support; fixes for install -127 on Huawei, the Find-My-Device ring, and Store companion detection."
+    },
+    {
+      "versionName": "0.3.18.252432-48",
+      "createdAt": "2026-12-05T23:32:00",
+      "notes": "## Orbit\n\n- Sync notifications: one tap in Cloud Messaging links every app so push notifications arrive.\n- Backup keeps notifications working after a reinstall by saving the push identity.\n- Re-link app: a per-app button that makes an app register again when notifications stop."
+    }
+  ]
 }
