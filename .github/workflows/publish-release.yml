@@ -1,0 +1,44 @@
+name: Publish release
+
+# Creates a GitHub Release from APKs already committed under releases/.
+# Runs on GitHub with the repo's own token, so it can publish releases.
+# Trigger it manually: Actions tab -> "Publish release" -> Run workflow.
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag"
+        required: true
+        default: "orbit-7"
+      name:
+        description: "Release title"
+        required: true
+        default: "Orbit 0.3.18.252432 (build 7)"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          NAME: ${{ inputs.name }}
+        run: |
+          set -eu
+          NOTES=".github/release-notes/${TAG}.md"
+          [ -f "$NOTES" ] || NOTES=/dev/stdin
+          gh release create "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "$NAME" \
+            --notes-file "$NOTES" \
+            releases/Orbit-252432095.apk \
+            releases/Orbit-Companion-84022637.apk \
+            orbit-update.json \
+            releases/SHA256SUMS-orbit-252432095.txt \
+            releases/SHA256SUMS-companion-84022637.txt
